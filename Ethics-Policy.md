@@ -1,0 +1,1 @@
+This is the Ethics Policy for Sign Sense Systems
