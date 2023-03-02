@@ -1,0 +1,1 @@
+This is the cultural policy for Sign Sense Systems
