@@ -1,1 +1,0 @@
-This is the business plan for Sign Sense Systems
