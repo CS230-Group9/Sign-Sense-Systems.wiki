@@ -27,4 +27,4 @@
 
 # Strategy:
 
-# Slogan:
+# Slogan: Your hands, your voice.
