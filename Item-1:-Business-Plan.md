@@ -25,6 +25,8 @@
 ## Raeyann Agarma - COO 
 <img src = "https://user-images.githubusercontent.com/70353051/223606854-65b6fec0-eb82-49f0-8b19-76f388b3b1c3.jpg" width="250">
 
+>Raeyann Agrama is a seasoned business executive with a track record of success in the technology industry. As the COO of Sign Sense Systems, a company that uses computer vision to translate sign language into spoken language, she has played a crucial role in driving the company's growth and innovation.
+
 ## Katrina Webb - CTO
 <img src = "https://user-images.githubusercontent.com/70353051/223604729-e3f0d320-65ec-4fa6-bc04-35e6baad3e9d.png" width="250">
 
