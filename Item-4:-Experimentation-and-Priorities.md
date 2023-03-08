@@ -14,8 +14,6 @@ The application will be integrated into popular video conferencing platforms to 
  
 # Priorities
 
-The following priorities will guide the development and implementation of the sign language computer vision translator application:
-
 Accuracy:
 The application must accurately translate sign language gestures into spoken or written language to ensure effective communication between deaf or hard-of-hearing individuals and those who do not understand sign language.
 
