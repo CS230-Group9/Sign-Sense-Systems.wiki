@@ -12,19 +12,17 @@
 
 # Teams:
 
-##CEO
-<img src = "https://user-images.githubusercontent.com/70353051/223602948-75add180-1443-4720-9868-b26f0fefeeb9.JPG" width="100">
-![TriPhamHeadshot2-min](https://user-images.githubusercontent.com/70353051/223602948-75add180-1443-4720-9868-b26f0fefeeb9.JPG)
+## CEO
+<img src = "https://user-images.githubusercontent.com/70353051/223602948-75add180-1443-4720-9868-b26f0fefeeb9.JPG" width="250">
 
-##CFO
-![DJHeadshot](https://user-images.githubusercontent.com/70353051/223603673-cae0b49b-1197-44d8-942d-84180ef074cb.png)
+## CFO
+<img src = "https://user-images.githubusercontent.com/70353051/223603673-cae0b49b-1197-44d8-942d-84180ef074cb.png" width="250">
 
-
-##COO 
+## COO 
 
 
-##CTO
-![KatHeadshot](https://user-images.githubusercontent.com/70353051/223603755-dff1df72-adf7-4c9f-80fa-325d54e6f64a.jpg)
+## CTO
+<img src = "https://user-images.githubusercontent.com/70353051/223604729-e3f0d320-65ec-4fa6-bc04-35e6baad3e9d.png" width="250">
 
 
 # Strategy:
