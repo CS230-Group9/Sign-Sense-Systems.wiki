@@ -6,7 +6,14 @@
 
 ## Where did our idea come from?
 
-## Purpose, value, and mission:
+## Purpose, value, and mission
+
+>The purpose of Sign Sense Systems is to improve the lives of deaf and hard-of-hearing individuals by developing innovative technology solutions that enable effective communication with non-signers.
+
+The values of Sign Sense Systems are centered around innovation, accessibility, and inclusivity. The company believes in pushing the boundaries of technology to create new and better ways for people to communicate and is committed to ensuring that its products and services are accessible to all. Sign Sense Systems also believes in the importance of inclusivity, both within the company and in the broader community.
+
+The mission of Sign Sense Systems is to create a world where communication barriers are eliminated for the deaf and hard-of-hearing community. To achieve this, the company is dedicated to developing and delivering the most advanced and user-friendly computer vision sign language translation technology. Sign Sense Systems also seeks to raise awareness about the importance of accessibility and inclusivity in the tech industry and beyond.
+
 
 # External Opportunities:
 
