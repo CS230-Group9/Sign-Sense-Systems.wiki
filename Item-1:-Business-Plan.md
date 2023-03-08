@@ -13,6 +13,7 @@
 # Teams:
 
 ##CEO
+<img src = "https://user-images.githubusercontent.com/70353051/223602948-75add180-1443-4720-9868-b26f0fefeeb9.JPG" width="100">
 ![TriPhamHeadshot2-min](https://user-images.githubusercontent.com/70353051/223602948-75add180-1443-4720-9868-b26f0fefeeb9.JPG)
 
 ##CFO
