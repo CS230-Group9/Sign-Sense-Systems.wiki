@@ -19,7 +19,7 @@
 <img src = "https://user-images.githubusercontent.com/70353051/223603673-cae0b49b-1197-44d8-942d-84180ef074cb.png" width="250">
 
 ## COO 
-
+<img src = "https://user-images.githubusercontent.com/70353051/223606854-65b6fec0-eb82-49f0-8b19-76f388b3b1c3.jpg" width="250">
 
 ## CTO
 <img src = "https://user-images.githubusercontent.com/70353051/223604729-e3f0d320-65ec-4fa6-bc04-35e6baad3e9d.png" width="250">
