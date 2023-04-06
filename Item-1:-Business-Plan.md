@@ -1,4 +1,4 @@
-# Company Name: Sign Sense Systems
+# Our Name: Sign Sense Systems
 
 Sign Sense Systems is a name that reflects our company's commitment to creating a powerful and intuitive communication system. We are dedicated to enhancing the lives of those who rely on sign language as their primary means of communication by providing them with a seamless and efficient way to interact with the world around them.
 
