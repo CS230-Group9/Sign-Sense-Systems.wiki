@@ -49,6 +49,6 @@ Katrina Webb is a tech lead at Sign Sense Systems, where she leads the software 
 </p>
 
 
-# Strategy:
+# Strategies Going Forward:
 
 # Slogan: Clear Communication, Computer Vision Translation
