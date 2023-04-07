@@ -51,4 +51,4 @@ Katrina Webb is a tech lead at Sign Sense Systems, where she leads the software 
 
 # Strategy:
 
-# Slogan: Your hands, your voice.
+# Slogan: Clear Communication, Computer Vision Translation
