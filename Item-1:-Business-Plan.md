@@ -22,7 +22,7 @@ Mission: How does Sign Sense Systems plan to expand its product line and service
 
 # External Opportunities:
 
-# Teams:
+# Meet the Team:
 
 ## Tri Pham - CEO
 Tri Pham is a visionary entrepreneur and the CEO of Sign Sense Systems, a pioneering company that uses computer vision technology to develop sign language translators. He was born in Vietnam in 1998 and grew up fascinated by software, which instilled in him a strong interest in technology and innovation from a young age.
