@@ -16,6 +16,8 @@ The word "systems" in our name signifies the advanced technology and complex alg
 
 ## Where did our idea come from?
 
+The idea for Sign Sense Systems originated from a combination of experiences. One of our founders took a sign language course, while another worked with the deaf community in their previous job. They both realized the communication barriers that existed and the need for a more efficient and accessible translation solution. This led to the inception of Sign Sense Systems.
+
 ## Purpose, value, and mission
 
 Purpose: How does Sign Sense Systems aim to improve the lives of people with disabilities through its technology?
