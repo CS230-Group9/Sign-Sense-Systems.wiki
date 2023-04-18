@@ -10,6 +10,10 @@ The word "systems" in our name signifies the advanced technology and complex alg
 
 ## Goals: 
 
+1. To revolutionize communication accessibility for the deaf and hard-of-hearing community by creating seamless and accurate computer vision translation technology.
+2. To become the leading provider of sign language translation software, integrating our technology into various platforms and devices to maximize accessibility.
+3. To foster continuous innovation and improvement in computer vision translation and contribute to the global efforts towards a more inclusive society.
+
 ## Where did our idea come from?
 
 ## Purpose, value, and mission
