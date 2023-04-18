@@ -57,6 +57,10 @@ Katrina Webb is a tech lead at Sign Sense Systems, where she leads the software 
 
 # Strategies Going Forward:
 
+## Case Study:
+
+A potential competitor in the computer vision translation space is Ava. Ava offers a mobile application that provides real-time transcription services for the deaf and hard-of-hearing community. From Ava, we learned the importance of creating a user-friendly interface, seamless integration across devices, and leveraging strategic partnerships to expand reach and accessibility.
+
 ## Differentiating from other companies:
 
 ### Sign Sense Systems aims to differentiate itself from competitors by focusing on the following aspects:
