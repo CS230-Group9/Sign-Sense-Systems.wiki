@@ -57,7 +57,7 @@ Raeyann Agrama is a seasoned business executive with a track record of success i
 </p>
 
 ## Katrina Webb - CTO
-Katrina Webb is a tech lead at Sign Sense Systems, where she leads the software development team. With a variety of experience in computer vision technology, Katrina is an expert in developing software solutions for sign interpretation operations. She has been instrumental in the successful launch of several drone products, including the award-winning Hand Interpretation Software. Katrina is a results-driven leader who values collaboration and innovation. 
+Katrina Webb is a results-driven tech lead at Sign Sense Systems with expertise in programming languages like C++ and Python. Her leadership and training experience, data analysis skills, and ability to create tutorial materials make her well-suited for leading software development teams, working with clients, and developing customized solutions. She has been instrumental in launching several successful drone products, including the award-winning Hand Interpretation Software.
 <p align="center">
 <img src = "https://user-images.githubusercontent.com/70353051/223604729-e3f0d320-65ec-4fa6-bc04-35e6baad3e9d.png" width="250">
 </p>
