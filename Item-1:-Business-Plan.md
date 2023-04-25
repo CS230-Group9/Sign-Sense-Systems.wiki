@@ -45,7 +45,7 @@ Tri Pham is a visionary entrepreneur and the CEO of Sign Sense Systems, a pionee
 </p>
 
 ## Dowell Standley - CFO
-Dowell Standley is an accomplished financial executive with over 6 years of experience in the technology industry. As Chief Financial Officer (CFO) of a leading tech company, he is responsible for overseeing all financial operations, including budgeting, forecasting, financial analysis, and reporting.
+Dowell Standley is an accomplished financial executive with over 6 years of experience in the technology industry. As Chief Financial Officer (CFO) of a leading tech company, he is responsible for overseeing all financial operations, including budgeting, forecasting, financial analysis, and reporting. With experience working at Kaiser Permanente, DJ is an invaluable asset in working with clients in the healthcare industry.
 <p align="center">
 <img src = "https://user-images.githubusercontent.com/70353051/223603673-cae0b49b-1197-44d8-942d-84180ef074cb.png" width="250">
 </p>
