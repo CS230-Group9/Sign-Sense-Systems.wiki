@@ -34,7 +34,7 @@ Measurable outcomes:
 2. The preferred pricing model among potential users and the percentage of users who consider it affordable.
 
  
-# Priorities
+# B) Priorities
 
 1. Accuracy
 2. Accessibility and Affordability
