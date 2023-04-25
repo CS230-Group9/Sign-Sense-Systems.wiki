@@ -24,19 +24,21 @@ Mission: How does Sign Sense Systems plan to expand its product line and service
 
 # C) External Opportunities:
 
-1. Co-marketing: 
+## Co-marketing: 
 
 Partnering with Samsung: Samsung is a leading smartphone manufacturer known for its innovative products. Showcasing our computer vision translation technology on Samsung devices would demonstrate seamless integration and reach a wide audience. [Samsung Homepage](https://www.samsung.com/)
 
 Partnering with Zoom: Zoom is a popular video conferencing software provider that could benefit from our translation technology, making communication more accessible for the deaf and hard-of-hearing community. [Zoom Homepage](https://zoom.us/)
 
-2. Funding opportunities: 
+## Funding opportunities: 
 
 National Science Foundation (NSF): The NSF offers various funding opportunities for research and development in technology and accessibility. Our computer vision translation technology aligns with their goal of promoting innovation that improves lives. [NSF Homepage](https://www.nsf.gov/)
 
 GV (formerly Google Ventures): GV has a history of investing in companies that focus on accessibility and human computing, such as the AI-powered transcription service Otter.ai. Our translation technology aligns with their investment strategy, making them a potential funding source. [Google Ventures Homepage](https://www.gv.com/)
 
-3. Co-development possibilities: Collaborating with companies that specialize in wearable technology, such as smart glasses, to create a specialized version of our translation software, enabling real-time sign language translation in a hands-free manner.
+## Co-development possibilities: 
+
+Vuzix: Vuzix specializes in wearable technology, such as smart glasses. Collaborating with them to create a specialized version of our translation software would allow for real-time, hands-free sign language translation. [Vizux Homepage](https://www.vuzix.com/)
 
 # D) Meet the Team:
 
