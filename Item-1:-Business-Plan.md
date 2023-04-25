@@ -1,4 +1,4 @@
-# Our Name: Sign Sense Systems
+# A) Our Name: Sign Sense Systems
 
 Sign Sense Systems is a name that reflects our company's commitment to creating a powerful and intuitive communication system. We are dedicated to enhancing the lives of those who rely on sign language as their primary means of communication by providing them with a seamless and efficient way to interact with the world around them.
 
@@ -6,7 +6,7 @@ Our name is inspired by the concept of "sense," which represents the intuitive n
 
 The word "systems" in our name signifies the advanced technology and complex algorithms working behind the scenes to make our product possible. It also reflects the comprehensive approach we take to addressing the challenges faced by the deaf and hard-of-hearing community.
 
-# Long-Term Vision Statement:
+# B) Long-Term Vision Statement:
 
 ## Goals: 
 
@@ -26,9 +26,9 @@ Values: How does Sign Sense Systems ensure that its technology is accessible, in
 
 Mission: How does Sign Sense Systems plan to expand its product line and services in the future to further its mission of using technology for social good?
 
-# External Opportunities:
+# C) External Opportunities:
 
-# Meet the Team:
+# D) Meet the Team:
 
 ## Tri Pham - CEO
 Tri Pham is a visionary entrepreneur and the CEO of Sign Sense Systems, a pioneering company that uses computer vision technology to develop sign language translators. He was born in Vietnam in 1998 and grew up fascinated by software, which instilled in him a strong interest in technology and innovation from a young age.
@@ -55,7 +55,7 @@ Katrina Webb is a tech lead at Sign Sense Systems, where she leads the software 
 </p>
 
 
-# Strategies Going Forward:
+# E) Strategies Going Forward:
 
 ## Case Study:
 
@@ -69,4 +69,4 @@ A potential competitor in the computer vision translation space is Ava. Ava offe
 2. Providing a seamless and user-friendly experience across various platforms and devices, ensuring ease of use and adaptability.
 3. Developing strong strategic partnerships to expand the reach and accessibility of our technology to a broader audience, ultimately enhancing the quality of life for the deaf and hard-of-hearing community.
 
-# Slogan: Clear Communication, Computer Vision Translation
+# F) Slogan: Clear Communication, Computer Vision Translation
