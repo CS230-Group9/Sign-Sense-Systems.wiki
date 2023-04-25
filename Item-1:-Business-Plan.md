@@ -46,7 +46,7 @@ Dowell Standley is an accomplished financial executive with over 6 years of expe
 <img src = "https://user-images.githubusercontent.com/70353051/223603673-cae0b49b-1197-44d8-942d-84180ef074cb.png" width="250">
 </p>
 
-## Raeyann Agarma - COO 
+## Raeyann Agrama - COO 
 Raeyann is a seasoned and highly analytical COO at Sign Sense Systems. She is responsible for overseeing the company's day-to-day operations and is adept at implementing efficient processes that optimize productivity and reduce costs. Her skills in negotiation and relationship-building ensure successful partnerships with clients and vendors. Raeyann's collaborative leadership approach ensures that the team is aligned toward the company's goals, making her a valuable member to the company's continued growth and success in the technology industry.
 <p align="center">
 <img src = "https://user-images.githubusercontent.com/70353051/223606854-65b6fec0-eb82-49f0-8b19-76f388b3b1c3.jpg" width="250">
