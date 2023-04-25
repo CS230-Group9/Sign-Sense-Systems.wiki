@@ -30,13 +30,13 @@ Partnering with Samsung: Samsung is a leading smartphone manufacturer known for 
 
 Partnering with Zoom: Zoom is a popular video conferencing software provider that could benefit from our translation technology, making communication more accessible for the deaf and hard-of-hearing community. [Zoom Homepage](https://zoom.us/)
 
-## Funding opportunities: 
+## Funding Opportunities: 
 
 National Science Foundation (NSF): The NSF offers various funding opportunities for research and development in technology and accessibility. Our computer vision translation technology aligns with their goal of promoting innovation that improves lives. [NSF Homepage](https://www.nsf.gov/)
 
 GV (formerly Google Ventures): GV has a history of investing in companies that focus on accessibility and human computing, such as the AI-powered transcription service Otter.ai. Our translation technology aligns with their investment strategy, making them a potential funding source. [Google Ventures Homepage](https://www.gv.com/)
 
-## Co-development possibilities: 
+## Co-development Possibilities: 
 
 Vuzix: Vuzix specializes in wearable technology, such as smart glasses. Collaborating with them to create a specialized version of our translation software would allow for real-time, hands-free sign language translation. [Vizux Homepage](https://www.vuzix.com/)
 
