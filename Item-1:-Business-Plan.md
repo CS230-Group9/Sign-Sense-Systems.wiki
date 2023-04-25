@@ -69,6 +69,30 @@ Katrina Webb is a results-driven tech lead at Sign Sense Systems with expertise 
 
 A potential competitor in the computer vision translation space is Ava. Ava offers a mobile application that provides real-time transcription services for the deaf and hard-of-hearing community. From Ava, we learned the importance of creating a user-friendly interface, seamless integration across devices, and leveraging strategic partnerships to expand reach and accessibility.
 
+## Key Milestones/Checkpoints (OKRs):
+
+### OKR 1: Improve the accuracy and efficiency of our computer vision translation technology
+
+Objective: Achieve a 95% accuracy rate in sign language recognition and translation by the end of year 3.
+1. Key Result 1: Improve the translation algorithm to reduce errors and enhance performance.
+2. Key Result 2: Continuously update and expand the sign language database to cover a wider range of signs and dialects.
+3. Key Result 3: Invest in research and development to stay ahead of technological advancements in computer vision and AI.
+
+### OKR 2: Expand our reach through strategic partnerships and collaborations
+
+Objective: Establish partnerships with at least 10 major technology companies, governments, or educational institutions by the end of year 5.
+1. Key Result 1: Identify and engage potential partners who share our vision of creating a more inclusive world.
+2. Key Result 2: Develop and present compelling proposals that demonstrate the benefits of integrating our technology into their platforms or services.
+3. Key Result 3: Continuously maintain and strengthen relationships with existing partners to ensure long-term collaboration.
+
+### OKR 3: Ensure accessibility and affordability of our technology
+
+Objective: Make our technology available to 80% of the deaf and hard-of-hearing community in our target markets by the end of year 5.
+1. Key Result 1: Develop a flexible pricing model that caters to different socioeconomic backgrounds, including subsidies or discounts for those in need.
+2. Key Result 2: Promote and raise awareness of our technology through targeted marketing campaigns and community outreach programs.
+3. Key Result 3: Continuously refine and optimize our technology to minimize costs without compromising quality.
+
+
 ## Differentiating from other companies:
 
 ### Sign Sense Systems aims to differentiate itself from competitors by focusing on the following aspects:
