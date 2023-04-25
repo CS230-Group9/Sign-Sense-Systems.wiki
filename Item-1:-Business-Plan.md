@@ -51,7 +51,7 @@ Dowell Standley is an accomplished financial executive with over 6 years of expe
 </p>
 
 ## Raeyann Agarma - COO 
-Raeyann Agrama is a seasoned business executive with a track record of success in the technology industry. As the COO of Sign Sense Systems, a company that uses computer vision to translate sign language into spoken language, she has played a crucial role in driving the company's growth and innovation.
+Raeyann is a seasoned and highly analytical COO at Sign Sense Systems. She is responsible for overseeing the company's day-to-day operations and is adept at implementing efficient processes that optimize productivity and reduce costs. Her skills in negotiation and relationship-building ensure successful partnerships with clients and vendors. Raeyann's collaborative leadership approach ensures that the team is aligned toward the company's goals, making her a valuable member to the company's continued growth and success in the technology industry.
 <p align="center">
 <img src = "https://user-images.githubusercontent.com/70353051/223606854-65b6fec0-eb82-49f0-8b19-76f388b3b1c3.jpg" width="250">
 </p>
