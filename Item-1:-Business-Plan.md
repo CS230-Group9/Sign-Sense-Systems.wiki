@@ -10,11 +10,11 @@ Sign Sense Systems is a name that reflects our company's commitment to creating 
 2. To become the leading provider of sign language translation software, integrating our technology into various platforms and devices to maximize accessibility.
 3. To foster continuous innovation and improvement in computer vision translation and contribute to the global efforts towards a more inclusive society.
 
-## Where did our idea come from?
+## Where Did Our Idea Come From?
 
 The idea for Sign Sense Systems originated from a combination of experiences. One of our founders took a sign language course, while another worked with the deaf community in their previous job. They both realized the communication barriers that existed and the need for a more efficient and accessible translation solution. This led to the inception of Sign Sense Systems.
 
-## Purpose, Value, and Mission
+## Purpose, Values, and Mission
 
 Purpose: How does Sign Sense Systems aim to improve the lives of people with disabilities through its technology?
 
