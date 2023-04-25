@@ -1,27 +1,41 @@
-# Experimentation
+# A) Experimentation
 
-Experimentation:
-To ensure the effectiveness and accuracy of the sign language computer vision translator application, the following experimentation will be conducted:
+## Experiment 1 (OKR 1): Testing the accuracy and efficiency of our computer vision translation technology.
 
-Data Collection:
-A large dataset of sign language gestures will be collected to train the machine learning algorithms that power the application. This dataset should include a wide variety of gestures from different sign languages to ensure accuracy and inclusivity.
+To cheaply create a prototype for this experiment, we can utilize open-source computer vision libraries (such as OpenCV) and existing sign language datasets to build a basic sign language recognition algorithm. Tools like TensorFlow and Keras can be used to train and test the algorithm on a small scale.
 
-User Testing:
-To ensure that the application is easy to use and effective in real-world scenarios, user testing will be conducted with both deaf and hearing individuals. The testing should include individuals from different backgrounds, ages, and proficiency levels in sign language.
+To involve potential customers, we can invite a diverse group of sign language users (varying in age, proficiency, and dialect) to participate in a controlled testing environment. Participants will be asked to perform a series of signed phrases, which the prototype will then attempt to translate in real-time.
 
-Integration Testing:
-The application will be integrated into popular video conferencing platforms to ensure seamless and effective communication during video calls. Integration testing will be conducted to ensure that the application does not interfere with the user experience of the video conferencing platform.
+Measurable outcomes:
+
+1. The percentage of correctly translated signs and phrases.
+2. The average time taken for the system to recognize and translate the signed input.
+
+## Experiment 2 (OKR 2): Testing the effectiveness of strategic partnerships and collaborations.
+
+For this experiment, we can create a mock-up of how our technology would integrate into a potential partner's platform or service. Using design tools like Adobe XD or Figma, we can create a visual representation of the integration without actually developing a functional prototype.
+
+We can then conduct surveys and interviews with potential partners and customers to assess their interest in and perceived benefits of the integration. This feedback will help us refine our partnership proposals and better understand the value proposition for potential partners.
+
+Measurable outcomes:
+
+1. The percentage of positive responses from potential partners.
+2. The number of partnerships established within a given timeframe.
+
+## Experiment 3 (OKR 3): Testing accessibility and affordability of our technology.
+
+To test accessibility, we can create a simple web-based demo of our technology using HTML, CSS, and JavaScript. This demo can be easily shared with potential users, who can then provide feedback on the user interface, ease of use, and overall experience.
+
+To test affordability, we can create various pricing models and present them to potential users through surveys or focus groups. Participants will be asked to evaluate the pricing options based on their perceived value and affordability.
+
+Measurable outcomes:
+
+1. The percentage of users who find the demo accessible and easy to use.
+2. The preferred pricing model among potential users and the percentage of users who consider it affordable.
+
  
 # Priorities
 
-Accuracy:
-The application must accurately translate sign language gestures into spoken or written language to ensure effective communication between deaf or hard-of-hearing individuals and those who do not understand sign language.
-
-Accessibility:
-The application should be accessible to a wide range of users, including those with different levels of sign language proficiency and from different backgrounds. The application should also be easy to use and integrate seamlessly into popular video conferencing platforms.
-
-Inclusivity:
-The application should be inclusive of different sign languages and dialects to ensure that users from different regions and backgrounds can effectively communicate using the application.
-
-Privacy:
-The application must ensure the privacy and security of users' data and information, including sign language gestures and translations. The application should comply with privacy regulations and ensure that user data is not shared or stored without their consent.
+1. Accuracy
+2. Accessibility and Affordability
+3. Effectiveness of Strategic Partnerships and Collaborations
