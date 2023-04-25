@@ -10,7 +10,7 @@ We strongly believe that diversity is an asset to our company because different 
 
 # B) Motivation:
 
-We believe that our core values: diversity, inclusivity, and accessibility, will revive the art of empathy in your group culture. Our strong values of understanding and empathy are what separate us from others. We pride ourselves on continuously striving to meet the needs of our customers and we welcome and appreciate constructive feedback from our clients and the community at large. Our desire is to service the community with tailored services of the highest quality possible. 
+We believe that our core values: diversity, inclusivity, and accessibility, will revive the art of empathy in our group culture. Our strong values of understanding and empathy are what separate us from others. We pride ourselves on continuously striving to meet the needs of our customers and we welcome and appreciate constructive feedback from our clients and the community at large. Our desire is to service the community with tailored services of the highest quality possible. 
 
 # C) Summary
 
