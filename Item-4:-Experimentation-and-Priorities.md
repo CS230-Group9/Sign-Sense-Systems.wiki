@@ -36,6 +36,6 @@ Measurable outcomes:
  
 # B) Priorities
 
-1. Accuracy
+1. Accuracy and Efficiency
 2. Accessibility and Affordability
 3. Effectiveness of Strategic Partnerships and Collaborations
