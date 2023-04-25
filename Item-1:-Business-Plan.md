@@ -14,7 +14,7 @@ Sign Sense Systems is a name that reflects our company's commitment to creating 
 
 The idea for Sign Sense Systems originated from a combination of experiences. One of our founders took a sign language course, while another worked with the deaf community in their previous job. They both realized the communication barriers that existed and the need for a more efficient and accessible translation solution. This led to the inception of Sign Sense Systems.
 
-## Purpose, value, and mission
+## Purpose, Value, and Mission
 
 Purpose: How does Sign Sense Systems aim to improve the lives of people with disabilities through its technology?
 
