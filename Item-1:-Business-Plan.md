@@ -89,7 +89,7 @@ Objective: Make our technology available to 80% of the deaf and hard-of-hearing 
 3. Key Result 3: Continuously refine and optimize our technology to minimize costs without compromising quality.
 
 
-## Differentiating from other companies:
+## Differentiating From Other Companies:
 
 ### Sign Sense Systems aims to differentiate itself from competitors by focusing on the following aspects:
 
