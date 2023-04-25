@@ -1,17 +1,24 @@
 # A) Core Values: 
 
-Sign Sense Systems is a company dedicated to increasing the inclusivity of the deaf and hard-of-hearing community so they may participate meaningfully in any endeavor, whether that be work, school, or social activity. With the advanced technology readily available to us and the people with the right skill and dedication, there is no reason or excuse for any person to be left behind because of a disability. 
+1. Inclusivity and Empathy: At Sign Sense Systems, we strive to be thought of as a compassionate and inclusive company that prioritizes the needs of the deaf and hard-of-hearing community. By putting ourselves in the shoes of those we serve, we aim to develop innovative solutions that bridge communication gaps and enhance the lives of our users.
 
-We believe that accessibility is a fundamental human right for all. We are expanding communication possibilities and providing these services with dignity. We design our services with the deaf community in mind so that people who are deaf or hard of hearing may fully participate in their business seamlessly. We strive to help remove common stigmas from linguistic minorities. Our aim is to help spread awareness of the deaf community and their specific needs. 
+2. Innovation and Adaptability: We pride ourselves on our ability to create cutting-edge computer vision technology for sign language interpretation. Our commitment to continuous improvement and staying ahead of industry advancements ensure that our products and services remain at the forefront of the market.
 
-We strongly believe that diversity is an asset to our company because different people bring unique and valuable perspectives that are otherwise not attainable. Our team is proudly made up of diverse individuals from all different backgrounds. Our business can be an asset to you because we have such a wide range of perspectives to offer. Additionally, we have a zero-tolerance approach to discrimination which is reflected in our team, clienteles, and affiliated partners. 
+3. Collaboration and Diversity: We believe that the best ideas come from diverse perspectives and collaborative environments. Our team members bring unique skills, backgrounds, and ideas that foster creativity and drive the development of high-quality products.
 
+4. Integrity and Transparency: Our relationships with stakeholders, including customers, partners, and employees, are built on trust and honesty. We are committed to maintaining open lines of communication and holding ourselves accountable for our actions.
 
+# B. Motivation
 
-# B) Motivation:
+We pride ourselves on continuously striving to meet the needs of our customers and we welcome and appreciate constructive feedback from our clients and the community at large. Our desire is to service the community with tailored services of the highest quality possible.
 
-We believe that our core values: diversity, inclusivity, and accessibility, will revive the art of empathy in our group culture. Our strong values of understanding and empathy are what separate us from others. We pride ourselves on continuously striving to meet the needs of our customers and we welcome and appreciate constructive feedback from our clients and the community at large. Our desire is to service the community with tailored services of the highest quality possible. 
+What we love: We are passionate about harnessing the power of technology to make a tangible impact on the lives of the deaf and hard-of-hearing community. Our team is inspired by the opportunity to create innovative solutions that foster seamless communication and empower our users to live more independently and confidently.
 
-# C) Summary
+What we fear: We understand that with great power comes great responsibility. Our primary concern is the misuse of our technology or the potential for it to inadvertently perpetuate exclusion or discrimination. To mitigate this, we are dedicated to maintaining rigorous ethical standards, seeking input from the communities we serve, and being transparent about our intentions and practices.
 
-Our key values are inclusivity, diversity, accessibility, and continuous improvement. We believe that with our core cultural values and our team's dedication we can make a difference and increase both awareness and accessibility, and our goal is to improve the overall quality of life for the hard of hearing and the deaf community. 
+# C. Summary
+
+1. Inclusive
+2. Innovative
+3. Collaborative
+4. Transparent
