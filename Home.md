@@ -1,1 +1,1 @@
-Welcome to the Entrepreneurism-Ethics wiki!
+# Welcome to Sign Sense Systems! We are a computer vision sign language translator company. 
