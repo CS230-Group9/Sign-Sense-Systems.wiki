@@ -13,17 +13,27 @@ This is our current set of ethical standards. Our set of ethical standards is su
 
 # Board
 
-1. Carol Padden is a professor at the University of California San Diego and an American Sign Language pioneer. She has studied the way that language influences our lives, particularly with American sign language, the way that language allows us to interact with the world. Dr. Padden will be incredibly helpful to us thanks to her experience in the practical use of sign language, and potential slang or expressions that we do not know because sign language is a somewhat rare language. 
+## Carol Padden
 
-![carolHeadshot](https://user-images.githubusercontent.com/70353051/235850351-aad1151e-810a-4bdb-9c54-071c3287ba67.png)
+Carol Padden is a professor at the University of California San Diego and an American Sign Language pioneer. She has studied the way that language influences our lives, particularly with American sign language, the way that language allows us to interact with the world. Dr. Padden will be incredibly helpful to us thanks to her experience in the practical use of sign language, and potential slang or expressions that we do not know because sign language is a somewhat rare language. 
 
-2. MinMin Chen is a research scientist at Google Brain, currently studying reinforcement learning and sequence modeling. She has a passion for studying the way that artificial intelligence works with data, and has also developed a marketing model for Amazon. Chen will be helpful to our cause because she has prior experience with artificial intelligence, and creating a model for this will be much more manageable with her skills. Furthermore, she will help us spread information about our product with data and advertising modeling. 
+<p align="center">
+<img src = "https://user-images.githubusercontent.com/70353051/235850351-aad1151e-810a-4bdb-9c54-071c3287ba67.png" width="250">
+</p>
 
-![minminHeadshot](https://user-images.githubusercontent.com/70353051/235850391-87734cd8-cf40-439c-86c5-b2a19984911d.png)
+## MinMin Chen
 
-3. Dr. Lisa Su is the CEO of Advanced Micro Devices (AMD). She has extensive prior experience with running a technology-related business, as well as technical knowledge, and education in electrical engineering. Su will be essential because she has a fundamental understanding of technology and the costs that come with it, as well as a good understanding of how to run a business. She will be our main business consultant and a top board member when it comes to technology. 
+MinMin Chen is a research scientist at Google Brain, currently studying reinforcement learning and sequence modeling. She has a passion for studying the way that artificial intelligence works with data, and has also developed a marketing model for Amazon. Chen will be helpful to our cause because she has prior experience with artificial intelligence, and creating a model for this will be much more manageable with her skills. Furthermore, she will help us spread information about our product with data and advertising modeling. 
 
-![lisaHeadshot](https://user-images.githubusercontent.com/70353051/235850442-e15e69ad-e460-4e76-8804-2ae0f7971177.png)
+<p align="center">
+<img src = "https://user-images.githubusercontent.com/70353051/235850391-87734cd8-cf40-439c-86c5-b2a19984911d.png" width="250">
+</p>
 
+## Dr. Lisa Su
 
+Dr. Lisa Su is the CEO of Advanced Micro Devices (AMD). She has extensive prior experience with running a technology-related business, as well as technical knowledge, and education in electrical engineering. Su will be essential because she has a fundamental understanding of technology and the costs that come with it, as well as a good understanding of how to run a business. She will be our main business consultant and a top board member when it comes to technology. 
+
+<p align="center">
+<img src = "https://user-images.githubusercontent.com/70353051/235850442-e15e69ad-e460-4e76-8804-2ae0f7971177.png" width="250">
+</p>
 
